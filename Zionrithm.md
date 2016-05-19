@@ -1,7 +1,7 @@
-# What is an Algorithm
+## What is an Algorithm
 The [Wikipedia](https://en.wikipedia.org/wiki/Algorithm) says "Algorithm is a self-contained step-by-step set of operations to be performed. Algorithms perform calculation, data processing, and/or automated reasoning tasks. "
 
-#Let us see what does it mean by playing a Game
+## Let us play a Zionrithm
 ```python
 
 while True:
@@ -22,3 +22,4 @@ while True:
 
         go(straight)        
     
+## Actions and Fun
