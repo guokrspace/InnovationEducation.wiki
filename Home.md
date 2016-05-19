@@ -38,7 +38,7 @@ The idea is that if it sees nothing, it just go straight, otherwise, the robot w
 To understand above, we need to understand
 - [What is a 2D dimenstion system?](https://en.wikipedia.org/wiki/Dimension)
 - [What is an Arrary?](https://en.wikipedia.org/wiki/Matrix_(mathematics))
-- What is called Algorithm?()
+- What is called Algorithm?(https://github.com/guokrspace/InnovationEducation/wiki/Zionrithm)
 
 ### 4. The smart algorithm
 It finally works with a improved software algorithm.
