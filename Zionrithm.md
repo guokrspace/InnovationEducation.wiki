@@ -8,7 +8,7 @@ while True:
     if class == Innovation class:
         if hit(door) or hit(door):
             go(left)
-        SDFASFSDFSDFSDF
+        
         if meet(male human):
             say(hello)
             go(left)
