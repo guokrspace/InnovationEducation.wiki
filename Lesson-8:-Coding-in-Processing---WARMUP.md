@@ -2,15 +2,14 @@
 The best way to learn about Processing is to take a look at the [Processing Website](https://processing.org/). Download it, install it, run some cool examples.
 
 # 2. Cool Examples:
-## 1. Interactive Design
-Yellowtail:
-Example->Demo->Graphics->Yellowtail
-
-### Seems the kids loves this Visual Interactivity, they immediately try to create by themselves!
+## Interactive Design
+* Try load Yellowtail from Example codes. It locates at Demo->Graphics->Yellowtail
+* **(Seems the kids loves this Visual Interactivity, they immediately try to create by themselves!)** 
 ![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Lesson08_01.png)
 ![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Lesson08_02.png)
 ![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Lesson08_03.png)
-## 2. Data Visualisation
+
+## Data Visualisation
 * This [tutorial](http://www.ibm.com/developerworks/library/os-datavis/index.html) has explained how to visualise the data from Math perspective.
 
 * You also can see some very interesting examples [here](http://openprocessing.org/collection/1122).
