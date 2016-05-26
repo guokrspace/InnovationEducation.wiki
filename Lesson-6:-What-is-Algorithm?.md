@@ -8,7 +8,7 @@ Zionrithm stands for ZionChurch Algorithm. This is a new way to explore and navi
 
 while True:
     if class == Innovation class:
-        if hit(wall) or hit(door):
+        if hit(obstacle):
             go(left)
         
         if meet(male human):
@@ -32,7 +32,7 @@ We were stuck in a infinite loop some where at the corner of a big hall. Then we
 ```Python
 while True:
     if class == Innovation class:
-        if hit(wall) or hit(door):
+        if hit(obstacle):
             direction = random(left, right, turnaround)
             go(direction)
          
