@@ -40,22 +40,23 @@ Example->Demo->Graphics->Yellowtail
 </Pre>
 
 ## 3. Add some controls, don't let is inflate outside the screen
-int inflation = 10;
-void setup()
-{
-    size(displayWidth,displayHeight);
-}
-void draw()
-{
-    background(0);
-    ellipse(width/2,height/2, inflation,inflation);
-    inflation += 10;
-    
-    if(inflation > height)
+<Pre>
+    int inflation = 10;
+    void setup()
     {
-       inflation = 10; 
+        size(displayWidth,displayHeight);
     }
-}
+    void draw()
+    {
+        background(0);
+        ellipse(width/2,height/2, inflation,inflation);
+        inflation += 10;
+    
+        if(inflation > height)
+        {
+           inflation = 10; 
+        }
+    }
 </Pre>
 ## 4.Make it colourful
 <Pre>
