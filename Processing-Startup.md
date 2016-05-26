@@ -67,3 +67,4 @@ void draw()
 
 ## 5. Adding some interactivity?
 * Follow the mouse - mouseX, mouseY!
+<Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
