@@ -73,8 +73,21 @@ The best way to learn about Processing is to take a look at the [Processing Webs
 ## 5. Adding some interactivity?
 * Follow the mouse - mouseX, mouseY!
 <Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
+
 * A hotspot or a button!
 <Pre>
+    int inflation = 10;
+    String button = "Button";
+    int x=width/2;
+    int y=height/2;
+
+    void setup()
+    {
+       x=width/2;  
+       y=height/2;
+
+       size(640,480);
+    }
     void draw()
     {
         background(0);
