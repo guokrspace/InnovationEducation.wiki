@@ -58,9 +58,12 @@ void draw()
     }
 }
 </Pre>
-## 3.Make it colourful
+## 4.Make it colourful
 <Pre>
     fill(100,0,0);
     ellipse(width/2,height/2, inflation,inflation);
 </Pre>
 * Question: How to make it inflate faster or slower?
+
+## 5. Adding some interactivity?
+* Follow the mouse - mouseX, mouseY!
