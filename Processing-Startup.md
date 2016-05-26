@@ -10,7 +10,7 @@ Example->Demo->Graphics->Yellowtail
 * You also can see some very interesting examples [here](http://openprocessing.org/collection/1122).
 
 # 3. What do we create today?
-1. It always start as
+## 1. It always start as
 <Pre>
     void setup()
     {
@@ -24,7 +24,7 @@ Example->Demo->Graphics->Yellowtail
 * Instructions inside setup(){} only read(execute) once
 * Instructions inside draw(){} will be repeatedly read.
 * ellipse is the function that draw a ellipse. It draws at (x,y) (width/2,height/2) and the height and width are (100,100)
-2. Let us make the ellipse inflate
+## 2. Let us make the ellipse inflate
 * We need a Variable: inflation. Variable is something that changes over time.
 <Pre>
     int inflation = 0;
@@ -38,3 +38,24 @@ Example->Demo->Graphics->Yellowtail
         inflation += 10;
     }
 </Pre>
+
+## 3. Add some controls, don't let is inflate outside the screen
+<Pre>
+int inflation = 10;
+void setup()
+{
+    size(displayWidth,displayHeight);
+}
+void draw()
+{
+    background(0);
+    ellipse(width/2,height/2, inflation,inflation);
+    inflation += 10;
+    
+    if(inflation > height)
+    {
+       inflation = 10; 
+    }
+}
+</Pre>
+## 3.Make it colourful
