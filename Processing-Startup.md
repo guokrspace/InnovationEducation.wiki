@@ -40,9 +40,9 @@ Example->Demo->Graphics->Yellowtail
 </Pre>
 
 ## 3. Add some controls, don't let is inflate outside the screen
-
-`int inflation = 10;`
-`void setup()`
+`Processing
+int inflation = 10;
+void setup()
 `{`
     `size(displayWidth,displayHeight);`
 `}`
