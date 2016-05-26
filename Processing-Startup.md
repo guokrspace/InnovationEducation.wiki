@@ -68,7 +68,7 @@ Example->Demo->Graphics->Yellowtail
 ## 5. Adding some interactivity?
 * Follow the mouse - mouseX, mouseY!
 <Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
-* A hotspot or a button!`
+* A hotspot or a button!
 
     `void draw()`
     `{`
