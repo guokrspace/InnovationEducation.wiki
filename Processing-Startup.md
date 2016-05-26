@@ -30,11 +30,11 @@ Example->Demo->Graphics->Yellowtail
     int inflation = 0;
     void setup()
     {
-        size(240,320);
+        size(displayWidth,displayHeight);
     }
     void draw()
     {
-        ellipse(120,160,100+inflation,100);
+        ellipse(width,height,100+inflation,100+inflation);
         inflation += 10;
     }
 </Pre>
