@@ -8,3 +8,33 @@ Example->Demo->Graphics->Yellowtail
 ## 2. Data Visualisation
 * This [tutorial](http://www.ibm.com/developerworks/library/os-datavis/index.html) has explained how to visualise the data from Math perspective.
 * You also can see some very interesting examples [here](http://openprocessing.org/collection/1122).
+
+# 3. What do we create today?
+1. It always start as
+<Pre>
+    void setup()
+    {
+        size(displayWidth,displayHeight);
+    }
+    void draw()
+    {
+        ellipse(width/2,height/2,100,100);
+    }
+</Pre>
+* Instructions inside setup(){} only read(execute) once
+* Instructions inside draw(){} will be repeatedly read.
+* ellipse is the function that draw a ellipse. It draws at (x,y) (width/2,height/2) and the height and width are (100,100)
+2. Let us make the ellipse inflate
+* We need a Variable: inflation. Variable is something that changes over time.
+<Pre>
+    int inflation = 0;
+    void setup()
+    {
+        size(240,320);
+    }
+    void draw()
+    {
+        ellipse(120,160,100+inflation,100);
+        inflation += 10;
+    }
+</Pre>
