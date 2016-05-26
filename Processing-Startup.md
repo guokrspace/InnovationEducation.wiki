@@ -26,7 +26,7 @@ Example->Demo->Graphics->Yellowtail
 * ellipse is the function that draw a ellipse. It draws at (x,y) (width/2,height/2) and the height and width are (100,100)
 ## 2. Let us make the ellipse inflate
 * We need a Variable: inflation. Variable is something that changes over time.
-`<Pre>`
+<Pre>
     `int inflation = 0;`
     `void setup()`
     `{`
@@ -37,7 +37,7 @@ Example->Demo->Graphics->Yellowtail
         `ellipse(width,height,100+inflation,100+inflation);`
         `inflation += 10;`
     `}`
-`</Pre>`
+</Pre>
 
 ## 3. Add some controls, don't let is inflate outside the screen
 
@@ -63,13 +63,13 @@ Example->Demo->Graphics->Yellowtail
     `fill(100,0,0);`
     `ellipse(width/2,height/2, inflation,inflation);`
 `</Pre>`
-`* Question: How to make it inflate faster or slower?`
+* Question: How to make it inflate faster or slower?
 
-`## 5. Adding some interactivity?`
-`* Follow the mouse - mouseX, mouseY!`
-`<Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>`
-`* A hotspot or a button!`
-`<Pre>`
+## 5. Adding some interactivity?
+* Follow the mouse - mouseX, mouseY!
+<Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
+* A hotspot or a button!`
+
     `void draw()`
     `{`
         `background(0);`
