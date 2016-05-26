@@ -29,6 +29,7 @@ The best way to learn about Processing is to take a look at the [Processing Webs
 * Instructions inside setup(){} only read(execute) once
 * Instructions inside draw(){} will be repeatedly read.
 * ellipse is the function that draw a ellipse. It draws at (x,y) (width/2,height/2) and the height and width are (100,100)
+
 ## 2. Let us make the ellipse inflate
 * We need a Variable: inflation. Variable is something that changes over time.
 <Pre>
