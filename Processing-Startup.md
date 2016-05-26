@@ -105,3 +105,4 @@ Example->Demo->Graphics->Yellowtail
     }
 </Pre>
 Congratulations! You have gone this far!
+![This is how is looks like](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/ProcessingLessonOne.png)
