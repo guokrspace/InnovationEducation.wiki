@@ -5,8 +5,14 @@ The best way to learn about Processing is to take a look at the [Processing Webs
 ## 1. Interactive Design
 Yellowtail:
 Example->Demo->Graphics->Yellowtail
+
+### Seems the kids loves this Visual Interactivity, they immediately try to create by themselves!
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Lesson08_01.png)
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Lesson08_02.png)
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Lesson08_03.png)
 ## 2. Data Visualisation
 * This [tutorial](http://www.ibm.com/developerworks/library/os-datavis/index.html) has explained how to visualise the data from Math perspective.
+
 * You also can see some very interesting examples [here](http://openprocessing.org/collection/1122).
 
 # 3. What do we create today?
@@ -105,4 +111,4 @@ Example->Demo->Graphics->Yellowtail
     }
 </Pre>
 Congratulations! You have gone this far!
-![This is how is looks like](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/ProcessingLessonOne.png)
+![This is how it looks like](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/ProcessingLessonOne.png)
