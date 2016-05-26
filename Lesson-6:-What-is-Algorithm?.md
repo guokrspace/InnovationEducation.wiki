@@ -49,6 +49,7 @@ while True:
 
         go(straight)    
 ```
-
+## Action again with the fix
+![infinite loop](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/infiniteloop.png)
 
 
