@@ -11,7 +11,7 @@ The following diagrams show how segmented(binarized) image looks like
 
 - Step II: Determine the line direction
 It crops the segmented image vertically evenly into 6 parts. For each part, it looks for a blob which is a part of the black line. Based on the position of each blob, it generate an array of X value. Based on the delta of the X values in the array, it can determine the trend(Left o right) of the line.
-![](./futureRestaurant/images/algorithm.png)
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/algorithm.png)
 For the details please look into the [code](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/CreeperRobot/CreeperOneEyeTwoLines.py).
 
 - [The video shows how the robot works](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/FollowRoad.MOV)
