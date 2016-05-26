@@ -59,3 +59,8 @@ void draw()
 }
 </Pre>
 ## 3.Make it colourful
+<Pre>
+    fill(100,0,0);
+    ellipse(width/2,height/2, inflation,inflation);
+</Pre>
+* Question: How to make it inflate faster or slower?
