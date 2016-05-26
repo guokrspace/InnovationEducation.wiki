@@ -40,37 +40,36 @@ Example->Demo->Graphics->Yellowtail
 </Pre>
 
 ## 3. Add some controls, don't let is inflate outside the screen
-`Processing
-`int inflation = 10;
-`void setup()
-`{`
-    `size(displayWidth,displayHeight);`
-`}`
-`void draw()`
-`{`
-    `background(0);`
-    `ellipse(width/2,height/2, inflation,inflation);`
-    `inflation += 10;`
+int inflation = 10;
+void setup()
+{
+    size(displayWidth,displayHeight);
+}
+void draw()
+{
+    background(0);
+    ellipse(width/2,height/2, inflation,inflation);
+    inflation += 10;
     
-    `if(inflation > height)`
-    `{`
-       `inflation = 10; `
-    `}`
-`}`
-`</Pre>`
-`## 4.Make it colourful`
-`<Pre>`
-    `fill(100,0,0);`
-    `ellipse(width/2,height/2, inflation,inflation);`
-`</Pre>`
+    if(inflation > height)
+    {
+       inflation = 10; 
+    }
+}
+</Pre>
+## 4.Make it colourful
+<Pre>
+    fill(100,0,0);
+    ellipse(width/2,height/2, inflation,inflation);
+</Pre>
 * Question: How to make it inflate faster or slower?
 
 ## 5. Adding some interactivity?
 * Follow the mouse - mouseX, mouseY!
 <Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
 * A hotspot or a button!
-
-    `void draw()
+<Pre>
+    void draw()
     {
         background(0);
     
@@ -103,5 +102,5 @@ Example->Demo->Graphics->Yellowtail
            }
         }
     }
-
+</Pre>
 Congratulations! You have gone this far!
