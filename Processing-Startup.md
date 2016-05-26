@@ -1,0 +1,10 @@
+# What is Processing and what is it for?
+The best way to learn about Processing is to take a look at the [Processing Website](https://processing.org/). Download it, install it, run some cool examples.
+
+# Cool Examples:
+## Interactive Design
+Yellowtail:
+Example->Demo->Graphics->Yellowtail
+## Data Visualisation
+*This [tutorial](http://www.ibm.com/developerworks/library/os-datavis/index.html) has explained how to visualise the data from Math perspective.
+*You also can see some very interesting examples [here](http://openprocessing.org/collection/1122).
