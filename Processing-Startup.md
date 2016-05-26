@@ -26,83 +26,83 @@ Example->Demo->Graphics->Yellowtail
 * ellipse is the function that draw a ellipse. It draws at (x,y) (width/2,height/2) and the height and width are (100,100)
 ## 2. Let us make the ellipse inflate
 * We need a Variable: inflation. Variable is something that changes over time.
-<Pre>
-    int inflation = 0;
-    void setup()
-    {
-        size(displayWidth,displayHeight);
-    }
-    void draw()
-    {
-        ellipse(width,height,100+inflation,100+inflation);
-        inflation += 10;
-    }
-</Pre>
+`<Pre>`
+    `int inflation = 0;`
+    `void setup()`
+    `{`
+        `size(displayWidth,displayHeight);`
+    `}`
+    `void draw()`
+    `{`
+        `ellipse(width,height,100+inflation,100+inflation);`
+        `inflation += 10;`
+    `}`
+`</Pre>`
 
-## 3. Add some controls, don't let is inflate outside the screen
-<Pre>
-int inflation = 10;
-void setup()
-{
-    size(displayWidth,displayHeight);
-}
-void draw()
-{
-    background(0);
-    ellipse(width/2,height/2, inflation,inflation);
-    inflation += 10;
+`## 3. Add some controls, don't let is inflate outside the screen`
+`<Pre>`
+`int inflation = 10;`
+`void setup()`
+`{`
+    `size(displayWidth,displayHeight);`
+`}`
+`void draw()`
+`{`
+    `background(0);`
+    `ellipse(width/2,height/2, inflation,inflation);`
+    `inflation += 10;`
     
-    if(inflation > height)
-    {
-       inflation = 10; 
-    }
-}
-</Pre>
-## 4.Make it colourful
-<Pre>
-    fill(100,0,0);
-    ellipse(width/2,height/2, inflation,inflation);
-</Pre>
-* Question: How to make it inflate faster or slower?
+    `if(inflation > height)`
+    `{`
+       `inflation = 10; `
+    `}`
+`}`
+`</Pre>`
+`## 4.Make it colourful`
+`<Pre>`
+    `fill(100,0,0);`
+    `ellipse(width/2,height/2, inflation,inflation);`
+`</Pre>`
+`* Question: How to make it inflate faster or slower?`
 
-## 5. Adding some interactivity?
-* Follow the mouse - mouseX, mouseY!
-<Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
-* A hotspot or a button!
-<Pre>
-    void draw()
-    {
-        background(0);
+`## 5. Adding some interactivity?`
+`* Follow the mouse - mouseX, mouseY!`
+`<Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>`
+`* A hotspot or a button!`
+`<Pre>`
+    `void draw()`
+    `{`
+        `background(0);`
     
-        stroke(0);
-        fill(100,0,0);
+        `stroke(0);`
+        `fill(100,0,0);`
 
-        ellipse(x, y, inflation, inflation);
+        `ellipse(x, y, inflation, inflation);`
     
-        inflation += 10;
+        `inflation += 10;`
     
-        if(inflation > 500)
-        {
-           inflation = 20; 
-        }
+        `if(inflation > 500)`
+        `{`
+           `inflation = 20; `
+        `}`
     
-        fill(#cccccc);
-        rect(width/2-100, height/2-50, 200, 100);
+        `fill(#cccccc);`
+        `rect(width/2-100, height/2-50, 200, 100);`
     
-        fill(0);
-        textSize(50);
-        textAlign(CENTER);
-        text("Button", width/2, height/2+20);
+        `fill(0);`
+        `textSize(50);`
+        `textAlign(CENTER);`
+        `text("Button", width/2, height/2+20);`
     
-        if(mouseX > width/2-100 && mouseX < width/2 +100)
-        {
-           if(mouseY > height/2-50 && mouseY <   height/2 + 50)
-           {
-               x += random(-10, 10);
-               y += random(-10, 10);
-           }
-        }
-    }
-</Pre>
+        `if(mouseX > width/2-100 && mouseX < width/2 +100)`
+        `{`
+           `if(mouseY > height/2-50 && mouseY <   height/2 + 50)`
+           `{`
+               `x += random(-10, 10);`
+               `y += random(-10, 10);`
+           `}`
+        `}`
+    `}`
+`</Pre>`
 
 Congratulations! You have gone this far!
