@@ -1,1 +1,0 @@
-Box I: The Future Restaurant
