@@ -25,7 +25,7 @@ while True:
         go(straight)        
 ```    
 ## ... We've got
-![zionrithm action](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Zonrithm.png)
+![zionrithm action](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/infiniteloop.png)
 
 ## There is bug!!
 We were stuck in a infinite loop some where at the corner of a big hall. Then we know this algorithm is buggy and need to be fixed. The solution is to add a random decision of turning right or left when hitting wall or door. The final algorithm looks like
@@ -50,6 +50,4 @@ while True:
         go(straight)    
 ```
 ## Action again with the fix
-![infinite loop](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/infiniteloop.png)
-
-
+![infinite loop](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Zonrithm.png)
