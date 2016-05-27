@@ -17,4 +17,6 @@ The best way to learn Python is to have Python work with Minecraft PI for differ
 
 
 ## L298N Chip for Motors Python driver. 
+* Raspberry PI communicate with L298N which is the driver of the Motor.
+![Connections](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/L298N-01.jpg)
 * [Code](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/CreeperRobot/CreeperLegs.py)
