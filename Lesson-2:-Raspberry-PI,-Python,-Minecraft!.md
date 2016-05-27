@@ -13,7 +13,7 @@ The best way to learn Python is to have Python work with Minecraft PI for differ
 * Set it up
 ![TV](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Setup%20Own%20Computer.jpg)
 * Run the program
-[Screen Shot](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/minecraft-01.jpg)
+![Screen Shot](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/minecraft-01.jpg)
 
 
 ## L298N Chip for Motors Python driver. 
