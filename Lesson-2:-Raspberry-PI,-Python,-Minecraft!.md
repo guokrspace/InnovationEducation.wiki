@@ -9,6 +9,12 @@ What does it look like, how to install the software and get it up running? Pleas
 * GPIO
 To learn about GPIO, please take a look at this [article](https://www.raspberrypi.org/documentation/usage/gpio/).
 ## [Python](www.python.org)
+The best way to learn Python is to have Python work with Minecraft PI for different kinds of fun program.
+* Set it up
+![TV](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Setup%20Own%20Computer.jpg)
+* Run the program
+[Video Clip](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/Minecraft%20Python.mp4)
+
 
 ## L298N Chip for Motors Python driver. 
 * [Code](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/CreeperRobot/CreeperLegs.py)
