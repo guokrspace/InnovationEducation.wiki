@@ -119,13 +119,13 @@ mc.postToChat("Move and have another go.")
 * [Code](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/CreeperRobot/CreeperLegs.py)
 The core part of the code is
 ```Python
-                        if mode == "reverse":
-                                io.output(self.leftmotor_in1_pin, io.HIGH)
-                                io.output(self.leftmotor_in2_pin, io.LOW)
-                        elif  mode == "forward":
-                                io.output(self.leftmotor_in1_pin, io.LOW)
-                                io.output(self.leftmotor_in2_pin, io.HIGH)
-                        else:
-                                io.output(self.leftmotor_in1_pin, io.LOW)
-                                io.output(self.leftmotor_in2_pin, io.LOW)
+   if mode == "reverse":
+      io.output(self.leftmotor_in1_pin, io.HIGH)
+      io.output(self.leftmotor_in2_pin, io.LOW)
+   elif  mode == "forward":
+      io.output(self.leftmotor_in1_pin, io.LOW)
+      io.output(self.leftmotor_in2_pin, io.HIGH)
+   else:
+      io.output(self.leftmotor_in1_pin, io.LOW)
+      io.output(self.leftmotor_in2_pin, io.LOW)
 ```
