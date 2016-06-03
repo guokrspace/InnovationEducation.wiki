@@ -71,6 +71,10 @@ The best way to learn about Processing is to take a look at the [Processing Webs
 </Pre>
 * Question: How to make it inflate faster or slower?
 
+* But what they created is always beyond your imagination (>^o^<)
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/processing_painting_alina_clarity.jpg)
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/processing_painting_michael_juran.jpg)
+![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/processing_paint_zhenneng.jpg)
 ## 5. Adding some interactivity?
 * Follow the mouse - mouseX, mouseY!
 <Pre>    ellipse(mouseX,mouseY, inflation,inflation); </Pre>
