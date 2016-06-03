@@ -71,7 +71,7 @@ The best way to learn about Processing is to take a look at the [Processing Webs
 </Pre>
 * Question: How to make it inflate faster or slower?
 
-* But what they created is always beyond your imagination (>^o^<)
+* But what they created are always beyond your imagination (>^o^<). They are so happy with their computer generated dynamic graphs first time in their lift time!
 ![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/processing_painting_alina_clarity.jpg)
 ![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/processing_painting_michael_juran.jpg)
 ![](https://github.com/guokrspace/InnovationEducation/blob/master/futureRestaurant/images/processing_paint_zhenneng.jpg)
