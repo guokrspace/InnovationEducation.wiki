@@ -5,7 +5,8 @@
 The Approach we follow for making a 3D Asset from Gaming is to build off the texture.
 
 1. Download the texture from [Texture.com](http://www.textures.com)
-2. Beautify the texturs with [GIMP](http://www.gimp.org). The steps include resize the image, canvas, auto white balance, remove unsharp mask etc.
+2. Beautify the texturs with [GIMP](http://www.gimp.org). 
+The steps include 1) cropping, 2)Perspective, 3)Resize the image and canvas, 4)auto white balance, 5)remove unsharp mask.
 
 ## Modelling based on the Texure
 1. Import the texture into Sketchup. 
