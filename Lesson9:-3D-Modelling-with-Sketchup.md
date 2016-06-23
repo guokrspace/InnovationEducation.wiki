@@ -1,0 +1,16 @@
+## Install Sketchup
+[Sketchup](http://www.sketchup.com/) is unlike Blender, Maya, 3DMax. It is more intuitive and gives simpler look&feel.
+
+## Texture
+The Approach we follow for making a 3D Asset from Gaming is to build off the texture.
+1. Download the texture from [Texture.com](http://www.textures.com)
+2. Beautify the texturs with [GIMP](http://www.gimp.org). The steps include resize the image, canvas, auto white balance, remove unsharp mask etc.
+
+## Modelling based on the Texure
+1. Import the texture into Sketchup. 
+2. Adjust the Camera perspective to adjust the perspective.
+3. Carve the rectangle and remove the unneeded part using Line Tool and Eraser Tool.
+4. Use Pull/Push Tool, Move Tool with Alt to duplicate to make the 2 layers of the Pallet.
+5. Insert the member use rectangle and Pull/Push tool.
+6. Use Paint tool to paint the.
+7. Add Wood End Texture.
