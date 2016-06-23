@@ -2,7 +2,7 @@
 [Sketchup](http://www.sketchup.com/) is unlike Blender, Maya, 3DMax. It is more intuitive and gives simpler look&feel.
 
 ## Texture
-The Approach we follow for making a 3D Asset from Gaming is to build off the texture.
+###The Approach we follow for making a 3D Asset from Gaming is to build off the texture.
 1. Download the texture from [Texture.com](http://www.textures.com)
 2. Beautify the texturs with [GIMP](http://www.gimp.org). The steps include resize the image, canvas, auto white balance, remove unsharp mask etc.
 
