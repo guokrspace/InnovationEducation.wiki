@@ -14,5 +14,8 @@ Open the Survival Shooter Demo project and give it a try.
 Identify each of those elements by Moving, Scaling it and Rotating it.
 
 ## Play the Game and discuss the Gameplay and the flaw
+1. Use Lego Bricks to build a fortress.
+2. Rigid Body: Try w/o Rigid Body
+3. Collider: See what happened w/o Collider
 
 ## Come up with your solution
